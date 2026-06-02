@@ -2,11 +2,14 @@
 
 Public assets for the MOR Finance reporting project.
 
-![logo](./logo.jpg)
+![logo](./logo.png)
 
 ## Logo
 
-Direct links to the logo:
+`logo.png` — transparent background (use this one). `logo.jpg` — original, white background.
 
-- Raw: `https://raw.githubusercontent.com/RJP1201/MOR-Finance/main/logo.jpg`
-- CDN: `https://cdn.jsdelivr.net/gh/RJP1201/MOR-Finance@main/logo.jpg`
+Direct links:
+
+- PNG (transparent) raw: `https://raw.githubusercontent.com/RJP1201/MOR-Finance/main/logo.png`
+- PNG (transparent) CDN: `https://cdn.jsdelivr.net/gh/RJP1201/MOR-Finance@main/logo.png`
+- JPG (white bg) raw: `https://raw.githubusercontent.com/RJP1201/MOR-Finance/main/logo.jpg`
